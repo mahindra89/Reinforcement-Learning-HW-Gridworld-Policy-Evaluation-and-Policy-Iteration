@@ -1,4 +1,4 @@
-# Gridworld Planning Lab
+# Gridworld Planning Simulator
 
 An interactive reinforcement learning planning app for exploring **policy
 evaluation** and **policy iteration** in a stochastic Gridworld.
@@ -46,7 +46,7 @@ The same concepts appear in:
 ```text
 .
 ├── app.py              # Streamlit interface
-├── gridworld_lab.py    # Gridworld and planning logic
+├── gridworld_planner.py    # Gridworld and planning logic
 ├── original/           # Preserved original notebook and README
 ├── requirements.txt
 ├── TRANSFORMATION.md

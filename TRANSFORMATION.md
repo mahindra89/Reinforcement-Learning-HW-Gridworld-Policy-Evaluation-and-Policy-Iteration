@@ -9,7 +9,7 @@ This repository keeps both versions of the project:
 
 | Area | Original version | Portfolio version |
 |---|---|---|
-| Framing | Homework notebook | Interactive stochastic planning lab |
+| Framing | Homework notebook | Interactive stochastic planning simulator |
 | Interface | Static Jupyter notebook | Streamlit dashboard |
 | Code organization | Notebook cells | Reusable Gridworld module plus UI |
 | User control | Fixed discount and transition settings | Sliders for discount factor, transition reliability, seed, and planning rounds |

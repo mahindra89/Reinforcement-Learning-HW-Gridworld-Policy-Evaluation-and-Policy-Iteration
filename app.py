@@ -1,12 +1,12 @@
 import pandas as pd
 import streamlit as st
 
-from gridworld_lab import GridworldConfig, policy_grid, run_policy_iteration, value_grid
+from gridworld_planner import GridworldConfig, policy_grid, run_policy_iteration, value_grid
 
 
-st.set_page_config(page_title="Gridworld Planning Lab", layout="wide")
+st.set_page_config(page_title="Gridworld Planning Simulator", layout="wide")
 
-st.title("Gridworld Planning Lab")
+st.title("Gridworld Planning Simulator")
 st.caption(
     "Explore policy evaluation and policy iteration in a stochastic navigation environment."
 )
